@@ -37,4 +37,5 @@ Each file must stay under Cloudflare's 25 MiB limit (the NAZO BOX video is about
 
 ## Sources
 
+- Epic Co-Author: screenshots from `d:/Affiliate/EPIC CO-AUTHOR/video-src` (the review video's recordings). Affiliate link and YouTube id go in `CONFIG` at the bottom of `public/epic-co-author/index.html`.
 - NAZO BOX video: `d:/Affiliate/NAZO BOX/bonus-video` (its README has the rebuild steps; output goes to `public/nazo-box/video/`).
